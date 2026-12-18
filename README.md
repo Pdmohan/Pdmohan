@@ -5,6 +5,3 @@
     <img src="https://raw.githubusercontent.com/Pdmohan/Pdmohan/output/github-contribution-grid-snake.svg" alt="贡献蛇/贡献贪吃蛇" style="visibility: visible; max-width: 100%;">
   </picture></themed-picture>
 </p>
-<p align="center" dir="auto">
-  <em><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">相似甚少，所学甚微 · 不断探索。</font></font></em>
-</p>
